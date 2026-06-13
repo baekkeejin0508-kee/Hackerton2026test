@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="바이브코딩(Vibe Coding) 소개 - 자연어와 직관으로 완성하는 새로운 개발 패러다임">
+    <title>Vibe Coding | 코딩의 새로운 파동</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Pretendard:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <nav class="navbar">
+        <div class="logo">Vibe<span>Coding</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+        </ul>
+        <button class="cta-btn-small">Get Started</button>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="badge">✨ The Future of Development</div>
+            <h1 class="title">Code with your <span class="gradient-text">Vibe</span></h1>
+            <p class="subtitle">문법과 씨름하지 마세요. 직관과 자연어로 아이디어를 현실로 만듭니다. AI와 함께 흐름을 타며 개발하는 새로운 패러다임, 바이브코딩입니다.</p>
+            <div class="hero-buttons">
+                <button class="cta-btn primary">경험해보기 <span class="arrow">→</span></button>
+                <button class="cta-btn secondary">더 알아보기</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="window-body">
+                    <div class="code-line prompt"><span class="user">User:</span> "우주 배경의 멋진 버튼을 만들어줘"</div>
+                    <div class="code-line loading">// AI is catching the vibe...</div>
+                    <div class="code-line generated"><span class="keyword">const</span> <span class="func">GalaxyButton</span> = () => {</div>
+                    <div class="code-line generated indent">  <span class="keyword">return</span> &lt;<span class="tag">button</span> <span class="attr">className</span>=<span class="string">"star-glow"</span>&gt;Launch&lt;/<span class="tag">button</span>&gt;;</div>
+                    <div class="code-line generated">};</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="features" id="features">
+        <h2 class="section-title">Why Vibe Coding?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="icon">🌊</div>
+                <h3>Flow State</h3>
+                <p>문법 오류에 막히지 않고 생각의 흐름(Flow)을 그대로 유지하며 개발할 수 있습니다. 아이디어에만 집중하세요.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🗣️</div>
+                <h3>Natural Language</h3>
+                <p>복잡한 코드 대신 일상적인 자연어로 AI에게 의도를 전달하여 원하는 결과물을 즉시 얻어냅니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">⚡</div>
+                <h3>Hyper Productivity</h3>
+                <p>단순 반복 작업은 AI에게 완전히 맡기고, 당신은 핵심 로직과 창의적인 아키텍처 설계에만 집중하세요.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Vibe Coding. Embrace the new wave of creation.</p>
+    </footer>
+
+    <script>
+        // Simple scroll reveal animation for feature cards
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.feature-card').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
