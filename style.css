@@ -1,12 +1,12 @@
 :root {
-    --bg-dark: #0a0a0f;
+    --bg-dark: #020208;
     --text-main: #f0f0f5;
     --text-muted: #a0a0b0;
-    --accent-primary: #7c3aed;
-    --accent-secondary: #ec4899;
-    --accent-tertiary: #3b82f6;
-    --glass-bg: rgba(255, 255, 255, 0.03);
-    --glass-border: rgba(255, 255, 255, 0.05);
+    --accent-primary: #8b5cf6;
+    --accent-secondary: #06b6d4;
+    --accent-tertiary: #d946ef;
+    --glass-bg: rgba(15, 15, 30, 0.3);
+    --glass-border: rgba(255, 255, 255, 0.1);
 }
 
 * {
@@ -25,6 +25,17 @@ body {
 }
 
 /* Background Effects */
+#starfield {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -3;
+    pointer-events: none;
+    background: radial-gradient(ellipse at bottom, #1b2735 0%, #020208 100%);
+}
+
 .background-grid {
     position: fixed;
     top: 0;
